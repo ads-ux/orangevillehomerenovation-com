@@ -1,8 +1,6 @@
 # Orangeville Home Renovation — Renovation Services Leads, Orangeville, Ontario
 
-> Connects Orangeville, Ontario homeowners and businesses needing home renovation work with a single vetted, exclusive local contractor. Part of the WeProvideLeads network of local-service lead generation sites.
-
-This site is a lead-generation and referral service, not a contracting company itself. Requests submitted through the contact form are matched with one qualified, exclusive contractor serving the area.
+> Serves Orangeville, Ontario homeowners and businesses needing home renovation work.
 
 ## Services
 - Kitchen Renovations: Cabinetry, countertops, layout changes, and full gut renovations.
